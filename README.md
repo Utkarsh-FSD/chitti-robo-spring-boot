@@ -11,6 +11,10 @@ Inspired by the classic "Chitti the Robot" red/green chip concept, the applicati
 - **Build Tool:** Maven
 - **Dependencies:** `spring-boot-starter`, `spring-boot-starter-test`
 
+## How To Run
+1.**Clone the repository:**
+
+
 ## 📂 Project Structure
 ```text
 SpringBootFirst/
